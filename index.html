@@ -3,12 +3,90 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Exodius Gaming</title>
-<meta name="description" content="Exodius Gaming is an independent studio. Our first game, BREACH, is a multiplayer voxel FPS coming to Steam in Early Access.">
-<meta property="og:title" content="Exodius Gaming">
-<meta property="og:description" content="Independent studio. BREACH, a multiplayer voxel FPS, is coming to Steam in Early Access.">
-<meta property="og:image" content="https://exodius-gaming.com/assets/hero.jpg">
+<title>Breach: free voxel FPS with destructible maps | Exodius Gaming</title>
+<meta name="description" content="Breach is a free-to-play team FPS on PC where every block can be broken, dug or built. Battles up to 16v16, four classes, Workshop maps. Wishlist it on Steam.">
+<link rel="canonical" href="https://exodius-gaming.com/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="image" href="/assets/hero.jpg" fetchpriority="high">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Exodius Gaming">
+<meta property="og:url" content="https://exodius-gaming.com/">
+<meta property="og:title" content="Breach: free voxel FPS with destructible maps">
+<meta property="og:description" content="Breach is a free-to-play team FPS on PC where every block can be broken, dug or built. Battles up to 16v16, four classes, Workshop maps. Wishlist it on Steam.">
+<meta property="og:image" content="https://exodius-gaming.com/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Breach logo over a voxel battlefield">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0e0f12">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://exodius-gaming.com/#studio",
+   "name": "Exodius Gaming",
+   "url": "https://exodius-gaming.com/",
+   "logo": "https://exodius-gaming.com/assets/icon-512.png",
+   "email": "breach-support@exodius-gaming.com"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://exodius-gaming.com/#site",
+   "name": "Exodius Gaming",
+   "url": "https://exodius-gaming.com/",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://exodius-gaming.com/#studio"
+   }
+  },
+  {
+   "@type": "VideoGame",
+   "@id": "https://exodius-gaming.com/#game",
+   "name": "Breach",
+   "url": "https://exodius-gaming.com/",
+   "description": "Free-to-play team FPS where every block can be broken, dug or built, in battles up to 16v16.",
+   "image": [
+    "https://exodius-gaming.com/assets/share.jpg",
+    "https://exodius-gaming.com/assets/shot-rochebrune.jpg",
+    "https://exodius-gaming.com/assets/shot-salines.jpg"
+   ],
+   "genre": [
+    "First-person shooter",
+    "Voxel",
+    "Action"
+   ],
+   "gamePlatform": "PC",
+   "operatingSystem": "Windows",
+   "applicationCategory": "Game",
+   "playMode": "MultiPlayer",
+   "isAccessibleForFree": true,
+   "inLanguage": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "zh-Hans",
+    "ja",
+    "pl",
+    "pt",
+    "ru"
+   ],
+   "author": {
+    "@id": "https://exodius-gaming.com/#studio"
+   },
+   "publisher": {
+    "@id": "https://exodius-gaming.com/#studio"
+   },
+   "sameAs": "https://store.steampowered.com/app/5252200/Breach/"
+  }
+ ]
+}
+</script>
 <style>
 :root{--bg:#0e0f12;--panel:#17191e;--line:#262a31;--text:#e9e4d6;--muted:#9a9a93;--accent:#eca52a}
 *{box-sizing:border-box}
@@ -26,10 +104,14 @@ nav a:hover{opacity:1;color:var(--accent)}
 .hero{position:relative;min-height:88vh;display:grid;place-items:center;text-align:center;
   background:linear-gradient(180deg,rgba(14,15,18,.55) 0%,rgba(14,15,18,.75) 60%,var(--bg) 100%),url(assets/hero.jpg) center/cover no-repeat}
 .hero-inner{padding:6rem 1.25rem 4rem}
+.hero h1{margin:0}
 .hero .logo{width:min(560px,86vw);margin:0 auto 1.5rem;filter:drop-shadow(0 6px 18px rgba(0,0,0,.6))}
 .tag{font-size:clamp(1.1rem,2.5vw,1.4rem);margin:0 0 1.75rem;text-shadow:0 2px 8px rgba(0,0,0,.7)}
-.badge{display:inline-block;border:2px solid var(--accent);color:var(--accent);padding:.55rem 1.1rem;font-weight:700;
-  text-transform:uppercase;letter-spacing:.12em;font-size:.85rem;background:rgba(14,15,18,.6)}
+.cta{display:inline-block;background:var(--accent);color:#14120c;padding:.8rem 1.6rem;font-weight:800;text-decoration:none;
+  text-transform:uppercase;letter-spacing:.08em;font-size:.95rem}
+.cta:hover{filter:brightness(1.1)}
+.cta:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.note{margin:1rem 0 0;font-size:.9rem;text-shadow:0 2px 8px rgba(0,0,0,.7)}
 section{padding:4.5rem 0}
 h2{font-size:1.6rem;margin:0 0 1rem;text-transform:uppercase;letter-spacing:.08em}
 h2::after{content:"";display:block;width:3rem;height:4px;background:var(--accent);margin-top:.5rem}
@@ -39,6 +121,8 @@ h2::after{content:"";display:block;width:3rem;height:4px;background:var(--accent
 .card p{margin:0;color:var(--muted)}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1rem;margin-top:2rem}
 .gallery img{border:1px solid var(--line);aspect-ratio:16/9;object-fit:cover;width:100%}
+.faq h3{margin:1.75rem 0 .25rem;font-size:1.05rem}
+.faq p{margin:0;max-width:44rem;color:var(--muted)}
 .studio{background:var(--panel);border-block:1px solid var(--line)}
 .studio p{max-width:44rem;color:var(--muted)}
 footer{padding:2rem 0;color:var(--muted);font-size:.9rem}
@@ -51,28 +135,29 @@ footer a{color:var(--text)}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/">Exodius <span>Gaming</span></a>
-    <nav><a href="#breach">Breach</a><a href="#studio">Studio</a><a href="/breach/privacy/">Privacy</a></nav>
+    <nav><a href="#breach">Breach</a><a href="#faq">FAQ</a><a href="#studio">Studio</a><a href="/breach/privacy/">Privacy</a></nav>
   </div>
 </header>
 
 <main>
   <div class="hero">
     <div class="hero-inner">
-      <img class="logo" src="assets/breach-logo.png" alt="BREACH" width="1108" height="282">
-      <p class="tag">A multiplayer voxel FPS where every wall can become a door.</p>
-      <span class="badge">Coming to Steam &middot; Early Access</span>
+      <h1><img class="logo" src="assets/breach-logo.png" alt="Breach" width="1108" height="282"></h1>
+      <p class="tag">A free multiplayer voxel FPS where every wall can become a door.</p>
+      <a class="cta" href="https://store.steampowered.com/app/5252200/Breach/">Wishlist on Steam</a>
+      <p class="note">Coming to Steam Early Access &middot; Free to play &middot; Windows</p>
     </div>
   </div>
 
   <section id="breach">
     <div class="wrap">
-      <h2>Breach</h2>
-      <p>Team-based firefights on fully destructible voxel maps. Dig a new angle, blow open a wall or build cover on the fly: the map changes with every round.</p>
+      <h2>A voxel shooter you can dig through</h2>
+      <p>Breach is a team FPS on fully destructible voxel maps, with battles up to 16v16. Blow open a wall, tunnel under the enemy or raise cover in the middle of a firefight.</p>
       <div class="features">
         <div class="card"><h3>Destructible maps</h3><p>Every block can be broken. Flank through walls, floors and hillsides.</p></div>
-        <div class="card"><h3>Classes</h3><p>Pick a role and a loadout that fits the way your team plays.</p></div>
-        <div class="card"><h3>Server-authoritative</h3><p>Fair online matches, protected by Easy Anti-Cheat.</p></div>
-        <div class="card"><h3>Built to grow</h3><p>Releasing in Early Access, shaped by player feedback.</p></div>
+        <div class="card"><h3>Four classes</h3><p>The Assault holds the line, the Pioneer builds, the Sapper breaks through and the Marksman watches the long sightlines.</p></div>
+        <div class="card"><h3>Fair matches</h3><p>Server-authoritative play protected by Easy Anti-Cheat. Weapon finishes are purely cosmetic.</p></div>
+        <div class="card"><h3>Your servers, your maps</h3><p>Play on official or community servers, host your own, or build a map in the editor and share it on the Steam Workshop.</p></div>
       </div>
       <div class="gallery">
         <img src="assets/shot-salines.jpg" alt="A player in a desert town on the Salines map" loading="lazy" width="1000" height="563">
@@ -82,10 +167,28 @@ footer a{color:var(--text)}
     </div>
   </section>
 
+  <section id="faq" class="faq">
+    <div class="wrap">
+      <h2>Questions</h2>
+      <h3>Is Breach free?</h3>
+      <p>Yes. Breach is free to play. Finishes are cosmetic, so nobody can buy an edge.</p>
+      <h3>When does Breach come out?</h3>
+      <p>Breach is coming to Steam Early Access. <a href="https://store.steampowered.com/app/5252200/Breach/">Add it to your wishlist</a> and Steam will tell you when it is out.</p>
+      <h3>Which platforms does it run on?</h3>
+      <p>Windows PC, through Steam.</p>
+      <h3>How many players are in a match?</h3>
+      <p>Battles go up to 16 against 16 on large maps such as Rochebrune and Les Salines.</p>
+      <h3>Can I host a server or make my own maps?</h3>
+      <p>Yes. You can run a community server, play on your local network, and publish maps made in the built-in editor on the Steam Workshop.</p>
+      <h3>Which languages are supported?</h3>
+      <p>English, French, German, Spanish, Portuguese, Polish, Russian, Japanese and Simplified Chinese.</p>
+    </div>
+  </section>
+
   <section id="studio" class="studio">
     <div class="wrap">
       <h2>Studio</h2>
-      <p>Exodius Gaming is an independent studio making multiplayer games. BREACH is our first title.</p>
+      <p>Exodius Gaming is an independent studio making multiplayer games. Breach is our first title.</p>
       <p>Contact: <a href="mailto:breach-support@exodius-gaming.com">breach-support@exodius-gaming.com</a></p>
     </div>
   </section>
@@ -94,6 +197,7 @@ footer a{color:var(--text)}
 <footer>
   <div class="wrap">
     <span>&copy; Exodius Gaming</span>
+    <span><a href="https://store.steampowered.com/app/5252200/Breach/">Breach on Steam</a></span>
     <span><a href="/breach/privacy/">Breach Privacy Policy</a></span>
   </div>
 </footer>

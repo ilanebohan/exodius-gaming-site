@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://exodius-gaming.com/sitemap.xml
