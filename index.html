@@ -4,22 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Breach: free voxel FPS with destructible maps | Exodius Gaming</title>
-<meta name="description" content="Breach is a free-to-play team FPS on PC where every block can be broken, dug or built. Battles up to 16v16, four classes, Workshop maps. Wishlist it on Steam.">
+<meta name="description" content="Breach is a free-to-play team FPS on PC in a voxel world you can blow up, dig through and build on. Battles up to 16v16, map editor, Workshop maps. Wishlist it on Steam.">
 <link rel="canonical" href="https://exodius-gaming.com/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" as="image" href="/assets/hero.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/hero.webp" media="(min-aspect-ratio: 5/4)" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/hero-mobile.webp" media="not all and (min-aspect-ratio: 5/4)" fetchpriority="high">
 <meta name="robots" content="max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Exodius Gaming">
 <meta property="og:url" content="https://exodius-gaming.com/">
 <meta property="og:title" content="Breach: free voxel FPS with destructible maps">
-<meta property="og:description" content="Breach is a free-to-play team FPS on PC where every block can be broken, dug or built. Battles up to 16v16, four classes, Workshop maps. Wishlist it on Steam.">
-<meta property="og:image" content="https://exodius-gaming.com/assets/share.jpg">
+<meta property="og:description" content="Breach is a free-to-play team FPS on PC in a voxel world you can blow up, dig through and build on. Battles up to 16v16, map editor, Workshop maps. Wishlist it on Steam.">
+<meta property="og:image" content="https://exodius-gaming.com/assets/share-dusk.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Breach logo over a voxel battlefield">
+<meta property="og:image:alt" content="Breach logo under a voxel soldier firing at dusk">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0e0f12">
 <script type="application/ld+json">
@@ -51,10 +52,19 @@
    "url": "https://exodius-gaming.com/",
    "description": "Free-to-play team FPS where every block can be broken, dug or built, in battles up to 16v16.",
    "image": [
-    "https://exodius-gaming.com/assets/share.jpg",
-    "https://exodius-gaming.com/assets/shot-rochebrune.jpg",
-    "https://exodius-gaming.com/assets/shot-salines.jpg"
+    "https://exodius-gaming.com/assets/share-dusk.jpg",
+    "https://exodius-gaming.com/assets/shots/breach-duel.webp",
+    "https://exodius-gaming.com/assets/shots/harbour.webp"
    ],
+   "trailer": {
+    "@type": "VideoObject",
+    "name": "Breach gameplay trailer",
+    "description": "Gameplay trailer for Breach, a free-to-play voxel FPS with destructible maps.",
+    "thumbnailUrl": "https://exodius-gaming.com/assets/trailer-poster.jpg",
+    "contentUrl": "https://exodius-gaming.com/assets/trailer.mp4",
+    "uploadDate": "2026-12-31",
+    "duration": "PT31S"
+   },
    "genre": [
     "First-person shooter",
     "Voxel",
@@ -101,12 +111,13 @@ header.top .wrap{display:flex;justify-content:space-between;align-items:center;h
 .brand span{color:var(--accent)}
 nav a{color:var(--text);text-decoration:none;margin-left:1.5rem;font-size:.9rem;opacity:.8}
 nav a:hover{opacity:1;color:var(--accent)}
-.hero{position:relative;min-height:88vh;display:grid;place-items:center;text-align:center;
-  background:linear-gradient(180deg,rgba(14,15,18,.55) 0%,rgba(14,15,18,.75) 60%,var(--bg) 100%),url(assets/hero.jpg) center/cover no-repeat}
-.hero-inner{padding:6rem 1.25rem 4rem}
+header.top .wrap,.hero-inner{max-width:140rem;padding-inline:clamp(1.25rem,5vw,6rem)}
+.hero{position:relative;min-height:88vh;display:grid;align-items:center;
+  background:linear-gradient(180deg,rgba(14,15,18,.45) 0%,rgba(14,15,18,0) 25%,rgba(14,15,18,0) 70%,var(--bg) 100%),linear-gradient(90deg,rgba(14,15,18,.7) 0%,rgba(14,15,18,0) 60%),url(assets/hero.webp) left center/cover no-repeat}
+.hero-inner{width:100%;margin:0 auto;padding-block:6rem 4rem}
 .hero h1{margin:0}
-.hero .logo{width:min(560px,86vw);margin:0 auto 1.5rem;filter:drop-shadow(0 6px 18px rgba(0,0,0,.6))}
-.tag{font-size:clamp(1.1rem,2.5vw,1.4rem);margin:0 0 1.75rem;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.hero .logo{width:min(480px,38vw);margin:0 0 1.5rem;filter:drop-shadow(0 6px 18px rgba(0,0,0,.6))}
+.tag{font-size:clamp(1.1rem,2.5vw,1.4rem);max-width:min(30rem,38vw);margin:0 0 1.75rem;text-shadow:0 2px 8px rgba(0,0,0,.7)}
 .cta{display:inline-block;background:var(--accent);color:#14120c;padding:.8rem 1.6rem;font-weight:800;text-decoration:none;
   text-transform:uppercase;letter-spacing:.08em;font-size:.95rem}
 .cta:hover{filter:brightness(1.1)}
@@ -115,12 +126,16 @@ nav a:hover{opacity:1;color:var(--accent)}
 section{padding:4.5rem 0}
 h2{font-size:1.6rem;margin:0 0 1rem;text-transform:uppercase;letter-spacing:.08em}
 h2::after{content:"";display:block;width:3rem;height:4px;background:var(--accent);margin-top:.5rem}
-.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem;margin-top:2rem}
-.card{background:var(--panel);border:1px solid var(--line);padding:1.25rem}
-.card h3{margin:0 0 .4rem;font-size:1.05rem;color:var(--accent)}
-.card p{margin:0;color:var(--muted)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1rem;margin-top:2rem}
-.gallery img{border:1px solid var(--line);aspect-ratio:16/9;object-fit:cover;width:100%}
+.trailer{padding-bottom:0}
+.trailer video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border:1px solid var(--line)}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1rem;margin-top:2rem}
+.card{background:var(--panel);border:1px solid var(--line)}
+.card h3{margin:1.25rem 1.25rem .4rem;font-size:1.05rem;color:var(--accent)}
+.card p{margin:0 1.25rem 1.25rem;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+.gallery a{border:1px solid var(--line)}
+.gallery a:hover{border-color:var(--accent)}
+.gallery img,.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
 .faq h3{margin:1.75rem 0 .25rem;font-size:1.05rem}
 .faq p{margin:0;max-width:44rem;color:var(--muted)}
 .studio{background:var(--panel);border-block:1px solid var(--line)}
@@ -128,7 +143,15 @@ h2::after{content:"";display:block;width:3rem;height:4px;background:var(--accent
 footer{padding:2rem 0;color:var(--muted);font-size:.9rem}
 footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between}
 footer a{color:var(--text)}
+@media not all and (min-aspect-ratio: 5/4){
+.hero{align-items:end;text-align:center;background:linear-gradient(180deg,rgba(14,15,18,.5) 0%,rgba(14,15,18,0) 25%,rgba(14,15,18,.1) 45%,rgba(14,15,18,.85) 75%,var(--bg) 100%),url(assets/hero-mobile.webp) 60% center/cover no-repeat}
+.hero .logo{width:min(560px,86vw);margin:0 auto 1.25rem}
+.tag{max-width:none}
+.hero-inner{padding-bottom:1.5rem}
+}
+@media (max-width:720px){.gallery{grid-template-columns:repeat(2,1fr);gap:.6rem}section{padding:3.5rem 0}.trailer{padding-bottom:0}}
 @media (max-width:540px){nav a{margin-left:.8rem;font-size:.8rem}.brand{font-size:.8rem;letter-spacing:.12em;white-space:nowrap}}
+@media (max-width:360px){nav a{margin-left:.6rem;font-size:.75rem}.brand{font-size:.7rem;letter-spacing:.06em}}
 </style>
 </head>
 <body>
@@ -149,20 +172,43 @@ footer a{color:var(--text)}
     </div>
   </div>
 
+  <section class="trailer" id="trailer">
+    <div class="wrap">
+      <video controls playsinline preload="none" poster="assets/trailer-poster.jpg" width="1920" height="1080" aria-label="Breach gameplay trailer">
+        <source src="assets/trailer.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
   <section id="breach">
     <div class="wrap">
       <h2>A voxel shooter you can dig through</h2>
       <p>Breach is a team FPS on fully destructible voxel maps, with battles up to 16v16. Blow open a wall, tunnel under the enemy or raise cover in the middle of a firefight.</p>
       <div class="features">
-        <div class="card"><h3>Destructible maps</h3><p>Every block can be broken. Flank through walls, floors and hillsides.</p></div>
-        <div class="card"><h3>Four classes</h3><p>The Assault holds the line, the Pioneer builds, the Sapper breaks through and the Marksman watches the long sightlines.</p></div>
-        <div class="card"><h3>Fair matches</h3><p>Server-authoritative play protected by Easy Anti-Cheat. Weapon finishes are purely cosmetic.</p></div>
-        <div class="card"><h3>Your servers, your maps</h3><p>Play on official or community servers, host your own, or build a map in the editor and share it on the Steam Workshop.</p></div>
+        <div class="card">
+          <img src="assets/shots/breach-duel-960.webp" srcset="assets/shots/breach-duel-960.webp 960w, assets/shots/breach-duel.webp 1920w" sizes="(max-width: 760px) 92vw, 540px" alt="Two soldiers trade fire as a brick wall blows open behind them" loading="lazy" width="960" height="540">
+          <h3>The map is part of the fight</h3><p>Blow a hole in a wall to open an angle nobody was watching. Tunnel under a position the enemy thought was safe, or pull up cover in the middle of a firefight.</p>
+        </div>
+        <div class="card">
+          <img src="assets/shots/shelled-valley-960.webp" srcset="assets/shots/shelled-valley-960.webp 960w, assets/shots/shelled-valley.webp 1920w" sizes="(max-width: 760px) 92vw, 540px" alt="Smoking shell craters in a valley at sunset" loading="lazy" width="960" height="540">
+          <h3>Maps that won't sit still</h3><p>On the large maps, a siren sounds, then shells flatten a whole district. A sandstorm swallows the long sightlines. The tide goes out and opens a new way in.</p>
+        </div>
+        <div class="card">
+          <img src="assets/shots/dusk-squad-960.webp" srcset="assets/shots/dusk-squad-960.webp 960w, assets/shots/dusk-squad.webp 1920w" sizes="(max-width: 760px) 92vw, 540px" alt="A squad in blue on a hillside at dusk" loading="lazy" width="960" height="540">
+          <h3>Every class has a job</h3><p>Hold the line, build walls and walkways, break through a position or watch the long sightlines. Each class unlocks new guns and finishes as you play.</p>
+        </div>
+        <div class="card">
+          <img src="assets/shots/desert-town-960.webp" srcset="assets/shots/desert-town-960.webp 960w, assets/shots/desert-town.webp 1920w" sizes="(max-width: 760px) 92vw, 540px" alt="A desert town seen from above" loading="lazy" width="960" height="540">
+          <h3>Your server, your map</h3><p>Play on official or community servers, host your own, or find a game on your LAN. Build a map in the editor and share it on the Steam Workshop.</p>
+        </div>
       </div>
       <div class="gallery">
-        <img src="assets/shot-salines.jpg" alt="A player in a desert town on the Salines map" loading="lazy" width="1000" height="563">
-        <img src="assets/shot-rochebrune.jpg" alt="Aerial view of the Rochebrune map" loading="lazy" width="1000" height="563">
-        <img src="assets/shot-salines-2.jpg" alt="Combat on the Salines map" loading="lazy" width="1000" height="563">
+        <a href="assets/shots/wall-firefight.webp"><img src="assets/shots/wall-firefight-960.webp" srcset="assets/shots/wall-firefight-960.webp 960w, assets/shots/wall-firefight.webp 1920w" sizes="(max-width: 720px) 46vw, 350px" alt="Soldiers firing over a concrete wall at sunset" loading="lazy" width="960" height="540"></a>
+        <a href="assets/shots/harbour.webp"><img src="assets/shots/harbour-960.webp" srcset="assets/shots/harbour-960.webp 960w, assets/shots/harbour.webp 1920w" sizes="(max-width: 720px) 46vw, 350px" alt="A harbour with a cargo ship and a lighthouse" loading="lazy" width="960" height="540"></a>
+        <a href="assets/shots/low-tide.webp"><img src="assets/shots/low-tide-960.webp" srcset="assets/shots/low-tide-960.webp 960w, assets/shots/low-tide.webp 1920w" sizes="(max-width: 720px) 46vw, 350px" alt="Soldiers wading through shallow water below a lighthouse" loading="lazy" width="960" height="540"></a>
+        <a href="assets/shots/fort-defence.webp"><img src="assets/shots/fort-defence-960.webp" srcset="assets/shots/fort-defence-960.webp 960w, assets/shots/fort-defence.webp 1920w" sizes="(max-width: 720px) 46vw, 350px" alt="Attackers caught in an explosion in front of a concrete fort" loading="lazy" width="960" height="540"></a>
+        <a href="assets/shots/blown-hull.webp"><img src="assets/shots/blown-hull-960.webp" srcset="assets/shots/blown-hull-960.webp 960w, assets/shots/blown-hull.webp 1920w" sizes="(max-width: 720px) 46vw, 350px" alt="An explosion tears open the hull of a ship" loading="lazy" width="960" height="540"></a>
+        <a href="assets/shots/behind-cover.webp"><img src="assets/shots/behind-cover-960.webp" srcset="assets/shots/behind-cover-960.webp 960w, assets/shots/behind-cover.webp 1920w" sizes="(max-width: 720px) 46vw, 350px" alt="Four soldiers behind a concrete wall" loading="lazy" width="960" height="540"></a>
       </div>
     </div>
   </section>
@@ -177,7 +223,9 @@ footer a{color:var(--text)}
       <h3>Which platforms does it run on?</h3>
       <p>Windows PC, through Steam.</p>
       <h3>How many players are in a match?</h3>
-      <p>Battles go up to 16 against 16 on large maps such as Rochebrune and Les Salines.</p>
+      <p>Battles go up to 16 against 16, with respawns and a shared team score.</p>
+      <h3>How do you deal with cheaters?</h3>
+      <p>Matches run on the server, which checks what players do, and Easy Anti-Cheat protects the game.</p>
       <h3>Can I host a server or make my own maps?</h3>
       <p>Yes. You can run a community server, play on your local network, and publish maps made in the built-in editor on the Steam Workshop.</p>
       <h3>Which languages are supported?</h3>
